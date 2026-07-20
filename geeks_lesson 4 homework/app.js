@@ -1,4 +1,4 @@
-// 1. Рейтинг фильма
+// 1. Задание
 function getRatingStars(rating) {
     if (rating < 1 || rating > 5) {
         return "";
@@ -13,7 +13,7 @@ console.log(getRatingStars(10));
 console.log(getRatingStars(-5));
 
 
-// 2. Цена со скидкой
+// 2. Задание
 function getPrice(price, discount) {
     return price - (price * discount / 100);
 }
@@ -22,7 +22,7 @@ console.log(getPrice(1000, 50));
 console.log(getPrice(800, 25));
 
 
-// 3. Обезличивание строки
+// 3. Задание
 function depersonalize(name) {
     if (name.length <= 2) {
         return name;
@@ -38,7 +38,7 @@ console.log(depersonalize("Батырбеков"));
 console.log(depersonalize("Нурбекович"));
 
 
-// 4. Сумма четных и нечетных чисел
+// 4. Задание
 function evenOddSum(arr) {
     let even = 0;
     let odd = 0;
